@@ -52,8 +52,8 @@ Having these resources embedded in the project enables AI coding assistants to b
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/mcp-server-python-template.git
-   cd mcp-server-python-template
+  git clone [https://github.com/Priyansiuu/mcp-python-server.git]
+  cd mcp-python-server
    ```
 
 2. Create a virtual environment and install dependencies:
